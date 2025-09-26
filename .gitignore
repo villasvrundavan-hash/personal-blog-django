@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder
+blog_env/
+
+# Ignore the SQLite database file
+db.sqlite3
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore VSCode settings folder (if you use VSCode)
+.vscode/
